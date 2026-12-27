@@ -18,10 +18,10 @@ footer{text-align:center;padding:76px 24px 90px}footer h2{margin-bottom:22px}foo
 dialog{border:0;background:none;padding:0;margin:auto;max-width:96vw}dialog::backdrop{background:rgba(8,14,26,.9)}dialog img{max-width:96vw;max-height:92svh;border-radius:14px;display:block}
 @media(min-width:900px){header{padding:40px 7vw 90px;background:linear-gradient(270deg,rgba(14,24,38,.86) 0%,rgba(14,24,38,.35) 50%,rgba(14,24,38,0) 70%),linear-gradient(180deg,transparent 78%,#0E1826 100%),url(m/hero.jpg) center 40%/cover no-repeat}header img{right:7vw;top:40px;height:54px}h2{padding:0 7vw}.st{padding:0 7vw 10px;gap:24px}header p{font-size:22px}}
 </style></head><body>
-<header><img src="../a/tg_white.png" alt="مجموعة بوابة السفر"><h1>لكل رحلة<br><em>زاد</em></h1><p>حملة إطلاق تطبيق زاد: 3 ريلز و10 بوستات.</p><div class="row"><a class="btn" href="../">افتحوا التطبيق</a><a class="btn o" href="#reels">شاهدوا الحملة</a></div></header>
+<header><img src="../a/tg_white.png" alt="مجموعة بوابة السفر"><h1>لكل رحلة<br><em>زاد</em></h1><p>حملة إطلاق تطبيق زاد: 3 ريلز و10 بوستات.</p><div class="row"><a class="btn" href="../">جرّبوا التصور التفاعلي</a><a class="btn o" href="#reels">شاهدوا الحملة</a></div></header>
 <section id="reels"><h2>الريلز</h2><div class="st" id="R"></div></section>
 <section class="p"><h2>عشر لحظات <em>من الرحلة</em></h2><div class="st" id="P"></div></section>
-<footer><h2>أغلقوا الحقيبة<br><em>والباقي على زاد</em></h2><a class="btn" href="../">جرّبوا التطبيق الآن</a><small>مجموعة بوابة السفر · الشاشات والمواعيد توضيحية</small></footer>
+<footer><h2>أغلقوا الحقيبة<br><em>والباقي على زاد</em></h2><a class="btn" href="../">جرّبوا التصور التفاعلي</a><small>مجموعة بوابة السفر · تصور لتجربة المستخدم، والشاشات والمواعيد توضيحية</small></footer>
 <dialog id="D"><img alt=""></dialog>
 <script>
 document.getElementById('R').innerHTML=[['لكل رحلة زاد','22 ثانية'],['رحلة كاملة بجملة واحدة','23 ثانية'],['وصلتم مكة؟ زاد معكم','20 ثانية']].map(function(r,i){return '<div class="r"><div class="v"><video src="m/reel-'+(i+1)+'.mp4" poster="m/cover-'+(i+1)+'.jpg" preload="none" playsinline></video><button aria-label="تشغيل '+r[0]+'"><i><svg width="30" height="30" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#122146"/></svg></i></button></div><b>'+r[0]+'</b><span>'+r[1]+'</span></div>'}).join('');
