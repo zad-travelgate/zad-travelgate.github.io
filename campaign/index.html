@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>زاد: حملة الإطلاق</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0E1826">
+<meta property="og:title" content="زاد: حملة الإطلاق"><meta property="og:description" content="لكل رحلة زاد. 3 ريلز و10 بوستات."><meta property="og:image" content="https://zad-travelgate.github.io/campaign/m/share.jpg">
+<link rel="icon" href="../a/icon-192.png"><style>
+@font-face{font-family:C;src:url(../a/cairo-r.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:C;src:url(../a/cairo-b.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth}body{font-family:C,system-ui,sans-serif;background:#0E1826;color:#fff;overflow-x:hidden}
+em{font-style:normal;color:#D4B37F}a{color:inherit;text-decoration:none}h1,h2{font-weight:700;line-height:1.25}
+.btn{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:18px;background:#D4B37F;color:#122146;font-weight:700;font-size:18px}.btn.o{background:rgba(255,255,255,.12);color:#fff}
+header{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 24px 54px;background:linear-gradient(180deg,rgba(14,24,38,.3) 0%,rgba(14,24,38,0) 25%,rgba(14,24,38,0) 40%,#0E1826 63%),url(m/hero.jpg) 19% 0/auto 66% no-repeat #0E1826}
+header img{position:absolute;top:26px;right:24px;height:40px}h1{font-size:clamp(56px,15vw,132px);line-height:1.08}header p{font-size:18px;line-height:1.9;color:#DCE2EF;margin:12px 0 24px}.row{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:64px 0}h2{font-size:clamp(34px,7vw,60px);padding:0 24px;margin-bottom:26px}
+.st{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 24px 10px;scrollbar-width:none}.st::-webkit-scrollbar{display:none}.st>*{flex:none;scroll-snap-align:center}
+.r{width:min(74vw,320px)}.r .v{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:9/16;background:#000}.r video{width:100%;height:100%;object-fit:cover;display:block}
+.r button{position:absolute;inset:0;border:0;background:linear-gradient(180deg,transparent 60%,rgba(8,14,26,.5));cursor:pointer}.r button i{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px;border-radius:50%;background:#D4B37F;display:grid;place-items:center}.r.on button{display:none}
+.r b{display:block;font-size:19px;margin-top:14px}.r span{color:#AEB8CC;font-size:15px}
+.p{background:linear-gradient(200deg,#F1EBE0,#DCD2C0);color:#122146}.p em{color:#8A6A2E}.p img{width:min(76vw,360px);border-radius:14px;display:block;box-shadow:0 20px 36px rgba(70,48,18,.28);cursor:zoom-in}
+footer{text-align:center;padding:76px 24px 90px}footer h2{margin-bottom:22px}footer small{display:block;color:#8D99B3;margin-top:44px;font-size:14px}
+dialog{border:0;background:none;padding:0;margin:auto;max-width:96vw}dialog::backdrop{background:rgba(8,14,26,.9)}dialog img{max-width:96vw;max-height:92svh;border-radius:14px;display:block}
+@media(min-width:900px){header{padding:40px 7vw 90px;background:linear-gradient(270deg,rgba(14,24,38,.86) 0%,rgba(14,24,38,.35) 50%,rgba(14,24,38,0) 70%),linear-gradient(180deg,transparent 78%,#0E1826 100%),url(m/hero.jpg) center 40%/cover no-repeat}header img{right:7vw;top:40px;height:54px}h2{padding:0 7vw}.st{padding:0 7vw 10px;gap:24px}header p{font-size:22px}}
+</style></head><body>
+<header><img src="../a/tg_white.png" alt="مجموعة بوابة السفر"><h1>لكل رحلة<br><em>زاد</em></h1><p>حملة إطلاق تطبيق زاد: 3 ريلز و10 بوستات.</p><div class="row"><a class="btn" href="../">افتحوا التطبيق</a><a class="btn o" href="#reels">شاهدوا الحملة</a></div></header>
+<section id="reels"><h2>الريلز</h2><div class="st" id="R"></div></section>
+<section class="p"><h2>عشر لحظات <em>من الرحلة</em></h2><div class="st" id="P"></div></section>
+<footer><h2>أغلقوا الحقيبة<br><em>والباقي على زاد</em></h2><a class="btn" href="../">جرّبوا التطبيق الآن</a><small>مجموعة بوابة السفر · الشاشات والمواعيد توضيحية</small></footer>
+<dialog id="D"><img alt=""></dialog>
+<script>
+document.getElementById('R').innerHTML=[['لكل رحلة زاد','22 ثانية'],['رحلة كاملة بجملة واحدة','23 ثانية'],['وصلتم مكة؟ زاد معكم','20 ثانية']].map(function(r,i){return '<div class="r"><div class="v"><video src="m/reel-'+(i+1)+'.mp4" poster="m/cover-'+(i+1)+'.jpg" preload="none" playsinline></video><button aria-label="تشغيل '+r[0]+'"><i><svg width="30" height="30" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#122146"/></svg></i></button></div><b>'+r[0]+'</b><span>'+r[1]+'</span></div>'}).join('');
+document.getElementById('P').innerHTML=Array.from({length:10},function(_,i){var n=('0'+(i+1)).slice(-2);return '<img loading="lazy" width="1080" height="1350" style="height:auto" src="m/post-'+n+'.jpg" alt="بوست '+n+'">'}).join('');
+document.querySelectorAll('.r').forEach(function(r){var v=r.querySelector('video');r.querySelector('button').onclick=function(){document.querySelectorAll('.r video').forEach(function(o){if(o!==v)o.pause()});r.classList.add('on');v.controls=true;v.play()};v.onended=function(){r.classList.remove('on');v.controls=false;v.load()}});
+var D=document.getElementById('D');document.getElementById('P').onclick=function(e){if(e.target.src){D.firstElementChild.src=e.target.src;D.showModal()}};D.onclick=function(){D.close()};
+</script></body></html>
